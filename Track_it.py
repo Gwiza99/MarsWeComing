@@ -11,6 +11,8 @@ from rich import box
 
 import pyfiglet
 
+import utils.transport
+import utils.session
 console= Console()
 connection= mysql.connector.connect(
     host="localhost",
